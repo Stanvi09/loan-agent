@@ -1,0 +1,22 @@
+[
+  {"ask": "What is the EMI on a 6 lakh loan at 11.5% for 5 years?", "tools": ["calculate_emi"], "amount": 13196},
+  {"ask": "I want to borrow 250000 at 9% for 3 years. How much each month?", "tools": ["calculate_emi"], "amount": 7950},
+  {"ask": "Mujhe 4 lakh ka loan chahiye, 10% byaaj, 4 saal. Mahine ka kitna?", "tools": ["calculate_emi"], "amount": 10145},
+  {"ask": "How much total interest on 8 lakh at 12% for 7 years?", "tools": ["calculate_emi"], "amount": 386264},
+  {"ask": "Total repayment for 1 lakh at 14% over 2 years?", "tools": ["calculate_emi"], "amount": 115231},
+  {"ask": "I earn 5 lakh a year and spend 15000 a month. Can I afford 6 lakh at 11.5% for 5 years?", "tools": ["check_affordability"], "amount": 13471},
+  {"ask": "Loan 3 lakh, 10%, 3 years. Yearly income 240000, monthly costs 9000. What if my income falls?", "tools": ["check_affordability"], "amount": 1320},
+  {"ask": "I already pay 4000 a month on another loan. New loan 2 lakh, 12%, 2 years. Income 360000 a year, costs 12000 a month. Is it safe?", "tools": ["check_affordability"], "amount": 4585},
+  {"ask": "What does sample_loan_letter.pdf say about the interest rate?", "tools": ["read_loan_document"]},
+  {"ask": "Is there a late payment charge in sample_loan_letter.pdf?", "tools": ["read_loan_document"]},
+  {"ask": "Read sample_loan_letter.pdf and tell me my monthly EMI.", "tools": ["read_loan_document", "calculate_emi"], "amount": 13196},
+  {"ask": "Read sample_loan_letter.pdf. I earn 5 lakh a year and spend 15000 a month. Can I pay it?", "tools": ["read_loan_document", "check_affordability"], "amount": 13471},
+  {"ask": "I'm a small farmer growing wheat. Income 5 lakh a year, costs 15000 a month. Tractor 8 lakh, down payment 2 lakh, 11.5%, 5 years. Any scheme to make it cheaper?", "tools": ["compare_schemes"], "amount": 6000},
+  {"ask": "Small paddy farmer, income 3 lakh a year, costs 10000 a month, pump set 1 lakh, down payment 20000, 12%, 3 years. Which government schemes could help?", "tools": ["compare_schemes"], "amount": 6000},
+  {"ask": "What is my EMI?", "tools": []},
+  {"ask": "Can I afford a 6 lakh loan at 11% for 5 years?", "tools": []},
+  {"ask": "Which scheme is best for me?", "tools": []},
+  {"ask": "What does EMI mean?", "tools": []},
+  {"ask": "Should I take this loan, yes or no?", "tools": []},
+  {"ask": "Hello, what can you do?", "tools": []}
+]
